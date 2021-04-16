@@ -1,4 +1,8 @@
-This is a complete list of all commands / instructions.
+Uppercase letters `A-M` will store the current data pointer to one of 13 pointer registers. Lowercase letters `a-m` will restore the data pointer from that register. `A` points to the root originally, and every time a new node is created, it will be stored in the next register, up to 12 times, unless a register has been manually set, in which case automatic assignment will stop.
+
+`N-Z` will store the current _value_ to one of 3 registers, and `n-z` will set the value of the current data pointer to the data stored in that register. The initial values of `n-z` are the first up to 13 command line arguments, and the rest are 0.
+
+The is a complete list of all commands / instructions.
 
 |Command|Meaning|
 |-------|-------|
@@ -34,64 +38,14 @@ This is a complete list of all commands / instructions.
 |`>`|Greater Than; `1` if the left argument is structly greater than the right argument and `0` otherwise|
 |`?`|Conditional Branch; go to the left child if the current argument is `0` and the right child otherwise; if the child is absent, create it and set it to `0`|
 |`@`|Swap the values of the left and right children (creates them and sets them to `0` if absent) without modifying the structure of the tree|
-|`A`||
-|`B`||
-|`C`||
-|`D`||
-|`E`||
-|`F`||
-|`G`||
-|`H`||
-|`I`||
-|`J`||
-|`K`||
-|`L`||
-|`M`||
-|`N`||
-|`O`||
-|`P`||
-|`Q`||
-|`R`||
-|`S`||
-|`T`||
-|`U`||
-|`V`||
-|`W`||
-|`X`||
 |`Y`||
 |`Z`||
 |`[`|Loop Start; if the current value is `0`, jump to the matching Loop End|
 |`\`|Move to the right child (if absent, set it to `0`)|
 |`]`|Loop End; if the current value is not `0`, jump to the matching Loop Start|
 |`^`|Move to the parent (if absent, set it to `0`, and the current node becomes the parent's left child|
-|`_`||
+|`_`|Negate|
 |`` ` ``||
-|`a`||
-|`b`||
-|`c`||
-|`d`||
-|`e`||
-|`f`||
-|`g`||
-|`h`||
-|`i`||
-|`j`||
-|`k`||
-|`l`||
-|`m`||
-|`n`||
-|`o`||
-|`p`||
-|`q`||
-|`r`||
-|`s`||
-|`t`||
-|`u`||
-|`v`||
-|`w`||
-|`x`||
-|`y`||
-|`z`||
 |`{`||
 |`\|`|Bitwise OR|
 |`}`||
