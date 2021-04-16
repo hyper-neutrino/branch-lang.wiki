@@ -29,3 +29,11 @@ AVL trees also use double-rotations, which are just a combination of a left rota
 Note that rotating Y left and then X right will result in the same tree as before.
 
 If the parent does not exist, it will be created with value 0.
+
+Note that these rotations only really make sense if you are left rotating from a node that is its parent's right child, or vice versa. If you right rotate a right child or left rotate a left child, it will do the following:
+
+```
+   c       [a]       b
+  / \  <-  / \  ->  / \
+[a]  b    b   c    c  [a]
+```
