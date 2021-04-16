@@ -7,7 +7,7 @@ Binary operations will modify the current value, using its children as the left 
 The code is to be supplied as the first command line argument. Any other arguments must be integers and will be put onto the tree; the first value is the present node, and each other value is the left child of the previous value's node. So for example, `./branch code 1 2 3` will start with a tree looking like:
 
 ```
-    1
+   [1]
    /
   2
  /
