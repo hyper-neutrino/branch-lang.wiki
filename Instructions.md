@@ -38,8 +38,6 @@ The is a complete list of all commands / instructions.
 |`>`|Greater Than; `1` if the left argument is structly greater than the right argument and `0` otherwise|
 |`?`|Conditional Branch; go to the left child if the current argument is `0` and the right child otherwise; if the child is absent, create it and set it to `0`|
 |`@`|Swap the values of the left and right children (creates them and sets them to `0` if absent) without modifying the structure of the tree|
-|`Y`||
-|`Z`||
 |`[`|Loop Start; if the current value is `0`, jump to the matching Loop End|
 |`\`|Move to the right child (if absent, set it to `0`)|
 |`]`|Loop End; if the current value is not `0`, jump to the matching Loop Start|
