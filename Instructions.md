@@ -43,7 +43,7 @@ The is a complete list of all commands / instructions.
 |`]`|Loop End; if the current value is not `0`, jump to the matching Loop Start|
 |`^`|Move to the parent (if absent, set it to `0`, and the current node becomes the parent's left child|
 |`_`|Negate|
-|`` ` ``||
+|`` ` ``|Pretty-print the tree. The upper half is the left side. Pointer values are included for debugging. The asterisk marks the current data pointer|
 |`{`|Swap the values of the parent and the right child (creates the parent (this node as the left child) first if needed)|
 |`\|`|Bitwise OR|
 |`}`|Swap the values of the parent and the left child (creates the parent (this node as the right child) first if needed)|
