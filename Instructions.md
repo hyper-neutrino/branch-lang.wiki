@@ -1,6 +1,6 @@
-Uppercase letters `A-M` will store the current data pointer to one of 13 pointer registers. Lowercase letters `a-m` will restore the data pointer from that register. `A` points to the root originally, and every time a new node is created, it will be stored in the next register, up to 12 times, unless a register has been manually set, in which case automatic assignment will stop. This does not include the nodes created by command line arguments.
+Uppercase letters `A-M` will store the current data pointer to one of 13 pointer registers. Lowercase letters `a-m` will restore the data pointer from that register. `A` points to the root originally, and every time a new node is created, it will be stored in the next register, up to 12 times, unless a register has been manually set, in which case automatic assignment will stop. This does not include the nodes created by command line arguments. Nothing will happen if you try to jump to a register that isn't set.
 
-`N-Z` will store the current _value_ to one of 3 registers, and `n-z` will set the value of the current data pointer to the data stored in that register. The initial values of `n-z` are the first up to 13 command line arguments, and the rest are 0.
+`N-Z` will store the current _value_ to one of 3 registers, and `n-z` will set the value of the current data pointer to the data stored in that register. The initial values of `n-z` are the first up to 13 command line arguments, and the rest are uninitialized (that is, trying to set the value to them will do nothing).
 
 The is a complete list of all commands / instructions.
 
