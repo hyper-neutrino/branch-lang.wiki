@@ -44,7 +44,7 @@ The is a complete list of all commands / instructions.
 |`^`|Move to the parent (if absent, set it to `0`, and the current node becomes the parent's left child|
 |`_`|Negate|
 |`` ` ``||
-|`{`||
+|`{`|Swap the values of the parent and the right child (creates the parent first if needed)|
 |`\|`|Bitwise OR|
-|`}`||
+|`}`|Swap the values of the parent and the left child (creates the parent first if needed)|
 |`~`|Bitwise NOT / complement|
