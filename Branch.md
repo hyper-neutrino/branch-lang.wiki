@@ -65,11 +65,11 @@ Binary operations will modify the current value, using its children as the left 
 |`Y`||
 |`Z`||
 |`[`|Loop Start; if the current value is `0`, jump to the matching Loop End|
-|`\`|Move to the right child (if absent, set it to `0`)|
+|`\\`|Move to the right child (if absent, set it to `0`)|
 |`]`|Loop End; if the current value is not `0`, jump to the matching Loop Start|
 |`^`|Move to the parent (if absent, set it to `0`, and the current node becomes the parent's left child|
 |`_`||
-|`` ` ``|placeholder|
+|`` ` ``||
 |`a`||
 |`b`||
 |`c`||
