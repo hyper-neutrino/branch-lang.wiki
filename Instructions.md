@@ -13,8 +13,8 @@ The is a complete list of all commands / instructions.
 |`%`|Modulo; returns `0` if the right argument is `0`|
 |`&`|Bitwise AND|
 |`'`||
-|`(`||
-|`)`||
+|`(`|Left Rotation (see the [rotations](https://github.com/hyper-neutrino/branch-lang/wiki/Rotations) page)|
+|`)`|Right Rotation (see the [rotations](https://github.com/hyper-neutrino/branch-lang/wiki/Rotations) page)|
 |`*`|Multiplication|
 |`+`|Addition|
 |`,`|Read a character and set the current value to its codepoint|
