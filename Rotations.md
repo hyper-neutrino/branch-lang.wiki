@@ -27,3 +27,5 @@ And its text description: the current node moves up to its parent's location, it
 AVL trees also use double-rotations, which are just a combination of a left rotation and a right rotation or vice versa.
 
 Note that rotating Y left and then X right will result in the same tree as before.
+
+If the parent does not exist, it will be created with value 0.
