@@ -7,12 +7,12 @@ The is a complete list of all commands / instructions.
 |Command|Meaning|
 |-------|-------|
 |`!`|Logical NOT; set the current value to `1` if it is `0`, and `0` otherwise|
-|`"`|Increment|
+|`"`|The left and right children of the current node become children of a new node, which becomes the right child of the current node (with value 0)|
 |`#`|Output the current value as a number|
 |`$`|Read a number to the current value|
 |`%`|Modulo; returns `0` if the right argument is `0`|
 |`&`|Bitwise AND|
-|`'`|Decrement|
+|`'`|The left and right children of the current node become children of a new node, which becomes the left child of the current node (with value 0)|
 |`(`|Left Rotation (see the [rotations](https://github.com/hyper-neutrino/branch-lang/wiki/Rotations) page)|
 |`)`|Right Rotation (see the [rotations](https://github.com/hyper-neutrino/branch-lang/wiki/Rotations) page)|
 |`*`|Multiplication|
