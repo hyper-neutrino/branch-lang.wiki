@@ -37,3 +37,5 @@ Note that these rotations only really make sense if you are left rotating from a
   / \  <-  / \  ->  / \
 [a]  b    b   c    c  [a]
 ```
+
+The new parent node will be created first if both children are absent.
