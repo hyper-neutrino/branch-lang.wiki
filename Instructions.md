@@ -7,12 +7,12 @@ The is a complete list of all commands / instructions.
 |Command|Meaning|
 |-------|-------|
 |`!`|Logical NOT; set the current value to `1` if it is `0`, and `0` otherwise|
-|`"`|The left and right children of the current node become children of a new node, which becomes the right child of the current node (with value 0)|
+|`"`|Copy the current value to its parent (creates the parent with this as the left child if needed)|
 |`#`|Output the current value as a number|
 |`$`|Read a number to the current value|
 |`%`|Modulo; returns `0` if the right argument is `0`|
 |`&`|Bitwise AND|
-|`'`|The left and right children of the current node become children of a new node, which becomes the left child of the current node (with value 0)|
+|`'`|Exponentiate|
 |`(`|Left Rotation (see the [rotations](https://github.com/hyper-neutrino/branch-lang/wiki/Rotations) page)|
 |`)`|Right Rotation (see the [rotations](https://github.com/hyper-neutrino/branch-lang/wiki/Rotations) page)|
 |`*`|Multiplication|
@@ -35,7 +35,7 @@ The is a complete list of all commands / instructions.
 |`^`|Move to the parent (if absent, set it to `0`, and the current node becomes the parent's left child|
 |`_`|Negate|
 |`` ` ``|Pretty-print the tree. The upper half is the left side. Pointer values are included for debugging. The asterisk marks the current data pointer|
-|`{`|Swap the values of the parent and the right child (creates the parent (this node as the left child) first if needed)|
+|`{`|Decrement|
 |`\|`|Bitwise OR|
-|`}`|Swap the values of the parent and the left child (creates the parent (this node as the right child) first if needed)|
+|`}`|Increment|
 |`~`|Bitwise NOT / complement|
