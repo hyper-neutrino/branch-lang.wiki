@@ -21,16 +21,7 @@ The is a complete list of all commands / instructions.
 |`-`|Subtraction|
 |`.`|Output the current value as a character by codepoint (doesn't work well for values outside of the printable ASCII range)|
 |`/`|Move to the left child (if absent, sets it to 0)|
-|`0`|Set the current value to 0|
-|`1`|Set the current value to 1|
-|`2`|Set the current value to 2|
-|`3`|Set the current value to 3|
-|`4`|Set the current value to 4|
-|`5`|Set the current value to 5|
-|`6`|Set the current value to 6|
-|`7`|Set the current value to 7|
-|`8`|Set the current value to 8|
-|`9`|Set the current value to 9|
+|`[0-9]+`|Set the current value to a number|
 |`:`|Division; returns `0` if the right argument is `0`|
 |`;`|Copy the parent's value to the current value; if absent, creates a parent and sets its value to `0` and its left child to the current node|
 |`<`|Less Than; `1` if the left argument is strictly less than the right argument and `0` otherwise|
