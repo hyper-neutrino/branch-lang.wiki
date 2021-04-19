@@ -6,5 +6,6 @@ You can use extra instructions by putting `` ` `` and then another character. To
 
 |Command|Description|
 |-------|-----------|
+|`` `D ``|Find the depth of the current subtree|
 |`` `L ``|Slice the leaves off of the current subtree|
 |`` `P ``|Pretty-print the tree. The `*` indicates the current node|
